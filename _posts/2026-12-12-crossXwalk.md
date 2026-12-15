@@ -58,3 +58,9 @@ Now crossXwalk fits the back of a car and can be transported easily to events!
 <figure class="thin half" markdown="span">
 ![CrossXWalk modification done](https://static.cloudygo.com/static/2026-CrossXWalk/CrossXWalk%20modification%20done.jpg)
 </figure>
+
+Ian and I did a system shakedown before Critical so that everything would work on site without any surprises.
+
+<figure class="thin half" markdown="span">
+![crossXwalk shakedown](https://static.cloudygo.com/static/2026-CrossXWalk/crossXwalk%20shakedown.jpg)
+</figure>
